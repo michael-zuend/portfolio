@@ -33,7 +33,7 @@
   },
   "skills": {
     "title": "My Skill Set",
-    "text": "In several projects I have built web applications with Angular, TypeScript and JavaScript, from the first layout to a working app with a database. I learn new technologies quickly and enjoy working my way into tools I have not used before.",
+    "text": "In my projects I have built frontends with Angular, TypeScript and JavaScript and backends with Python, Django REST Framework and PostgreSQL that run in Docker on my own Linux server. I learn new technologies quickly and enjoy getting into tools I do not know yet.",
     "challengeTitle": "Challenge me",
     "challenge": "Need a technology I haven't used yet? I'm happy to learn it and use it in your project.",
     "cta": "Let's talk"

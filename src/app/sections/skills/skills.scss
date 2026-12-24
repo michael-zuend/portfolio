@@ -5,7 +5,7 @@
   display: block;
 
   @include desktop {
-    flex: 0 0 u(1300);
+    flex: 0 0 u(1684);
     height: 100dvh;
   }
 
@@ -49,7 +49,7 @@
     position: absolute;
     left: u(160);
     top: u(471);
-    width: u(865);
+    width: u(1150);
     font-size: u(18);
     line-height: u(22);
   }
@@ -59,7 +59,7 @@
     left: u(139);
     top: u(568);
     display: grid;
-    grid-template-columns: repeat(6, u(128));
+    grid-template-columns: repeat(9, u(128));
     grid-auto-rows: u(136);
     font-size: u(18);
     line-height: u(22);
@@ -73,9 +73,9 @@
 
   .challenge-text {
     position: absolute;
-    left: u(805);
+    left: u(1061);
     top: u(728);
-    width: u(222);
+    width: u(300);
     font-size: u(16);
     line-height: u(19);
   }
@@ -85,7 +85,7 @@
   }
 
   .arrow {
-    left: u(1122);
+    left: u(1506);
     top: u(363);
   }
 }
