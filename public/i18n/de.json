@@ -19,7 +19,7 @@
     "github": "GitHub-Profil"
   },
   "hero": {
-    "role": "Frontend Developer",
+    "role": "Fullstack Developer",
     "location": "Oberriet SG"
   },
   "whyMe": {
@@ -50,7 +50,7 @@
     "showMore": "Mehr anzeigen",
     "showLess": "Weniger anzeigen",
     "ongoingTitle": "Aktuelles Projekt",
-    "ongoing": "Zurzeit baue ich ein Backend mit Docker und einer CI/CD-Pipeline. Sicherheit plane ich von Anfang an mit ein: automatische Tests, Prüfung der Abhängigkeiten und saubere Deployments. Gute Planung entscheidet, ob ein Projekt nur läuft oder langfristig trägt.",
+    "ongoing": "Als Nächstes baue ich meine Projekte in Richtung DevSecOps aus: CI/CD-Pipelines, die jede Änderung testen, die Abhängigkeiten prüfen und automatisch auf meinen eigenen Server deployen. Sicherheit plane ich ab der ersten Codezeile mit ein.",
     "ongoingCta": "Lass uns reden",
     "join": {
       "about": "Kanban-Taskmanager. Aufgaben erstellen, Kontakten zuweisen und per Drag-and-drop verschieben. Anfragen per E-Mail wandelt ein KI-Workflow automatisch in Aufgaben um.",
@@ -63,7 +63,25 @@
     "dabubble": {
       "about": "Team-Chat nach dem Vorbild von Slack: Channels, Direktnachrichten, Threads und Reaktionen in Echtzeit, mit Google- und Gäste-Login.",
       "third": "Als Gruppenprojekt geplant, wegen zu weniger Teilnehmer habe ich es allein in Angular mit Signals und Firebase umgesetzt. Ich habe gelernt, Daten mit Firestore-Regeln abzusichern (standardmässig gesperrt, nur für Mitglieder) und viele Echtzeit-Listener sauber und schnell zu halten."
-    }
+    },
+    "coderr": {
+      "about": "Freelancer-Plattform: Anbieter bieten Dienstleistungen in drei Paketen an, Kunden bestellen und bewerten sie. Die API läuft in Docker auf meinem eigenen Server.",
+      "third": "Mein erstes eigenes Deployment: Ich habe einen Linux-Server eingerichtet, ihn mit SSH-Keys, Firewall und HTTPS abgesichert und betreibe die API in Docker. GitHub Actions führt bei jedem Push Tests und Sicherheitsprüfungen aus."
+    },
+    "videoflix": {
+      "about": "Video-Streaming-Plattform. Hochgeladene Videos werden im Hintergrund in HLS-Streams mit 480p, 720p und 1080p umgewandelt und im Browser abgespielt.",
+      "third": "Hintergrund-Jobs mit Redis und RQ, FFmpeg und Docker. Ein Code-Review hat zwei Sicherheitslücken gefunden, die meine Tests übersehen hatten. Seitdem prüfe ich meine APIs auch aus Sicht eines Angreifers."
+    },
+    "quizly": {
+      "about": "Macht aus einem YouTube-Video ein Quiz: Der Ton wird heruntergeladen, mit Whisper transkribiert und von Gemini in zehn Fragen umgewandelt.",
+      "third": "Mehrere externe Werkzeuge in einem Ablauf verbinden: yt-dlp, ein lokales KI-Modell und eine KI-API. Ich habe gelernt, API-Schlüssel aus dem Code herauszuhalten und Fehler externer Dienste sauber abzufangen."
+    },
+    "kanmind": {
+      "about": "REST-API für ein Kanban-Board: Boards mit Mitgliedern, Aufgaben mit Status, Priorität und Prüfer sowie Kommentare.",
+      "third": "Meine erste Django-REST-API. Ich habe gelernt, wie Berechtigungen festlegen, wer was lesen oder ändern darf, zum Beispiel dass nur Mitglieder ein Board sehen und nur der Besitzer es löschen darf."
+    },
+    "group_backend": "Backend-Projekte",
+    "group_frontend": "Frontend-Projekte"
   },
   "contact": {
     "title": "Kontakt",

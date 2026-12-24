@@ -10,7 +10,7 @@ import { ProjectCard } from './project-card/project-card';
   imports: [TranslatePipe, NextArrow, ProjectCard],
   templateUrl: './my-work.html',
   styleUrl: './my-work.scss',
-  host: { id: 'my-work' },
+  host: { id: 'my-work', '[style.--count]': 'projects.length' },
 })
 export class MyWork {
   protected readonly nav = inject(NavService);

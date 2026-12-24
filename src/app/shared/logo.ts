@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 
 /**
- * "MZ" logo with the curved text "frontend developer", styled like the Figma template.
+ * "MZ" logo with the curved text "fullstack developer", styled like the Figma template.
  * Inline SVG so that the Quantico web font is used.
  */
 @Component({
@@ -11,7 +11,7 @@ import { Component } from '@angular/core';
       <defs>
         <path id="logo-arc" d="M12 66 A52 52 0 0 1 116 66" />
       </defs>
-      <text class="arc"><textPath href="#logo-arc" startOffset="50%" text-anchor="middle">frontend developer</textPath></text>
+      <text class="arc"><textPath href="#logo-arc" startOffset="50%" text-anchor="middle">fullstack developer</textPath></text>
       <text class="mz" x="64" y="78" text-anchor="middle">MZ</text>
     </svg>
   `,

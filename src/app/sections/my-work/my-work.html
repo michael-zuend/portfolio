@@ -2,7 +2,12 @@
 
 <ul class="cards">
   @for (project of projects; track project.key; let i = $index) {
-    <li data-snap><app-project-card [project]="project" [number]="i + 1" /></li>
+    <li data-snap>
+      @if (i === 0 || projects[i - 1].category !== project.category) {
+        <p class="group-label">{{ 'work.group_' + project.category | translate }}</p>
+      }
+      <app-project-card [project]="project" [number]="i + 1" />
+    </li>
   }
 </ul>
 

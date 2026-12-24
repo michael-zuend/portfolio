@@ -19,7 +19,7 @@
     "github": "GitHub profile"
   },
   "hero": {
-    "role": "Frontend Developer",
+    "role": "Fullstack Developer",
     "location": "Oberriet, Switzerland"
   },
   "whyMe": {
@@ -50,7 +50,7 @@
     "showMore": "Show me more",
     "showLess": "Show me less",
     "ongoingTitle": "Ongoing project",
-    "ongoing": "I am currently building a backend with Docker and a CI/CD pipeline. My focus is on security from the start: automated tests, dependency checks and clean deployments. Good planning makes the difference between a project that runs and one that lasts.",
+    "ongoing": "Next I am expanding my projects towards DevSecOps: CI/CD pipelines that test every change, check the dependencies and deploy automatically to my own server. Security is part of the plan from the first line of code.",
     "ongoingCta": "Let's talk",
     "join": {
       "about": "Kanban task manager. Create tasks, assign contacts and move them by drag and drop. Stakeholders can send requests by e-mail, an AI workflow turns them into tasks.",
@@ -63,7 +63,25 @@
     "dabubble": {
       "about": "Slack-like team chat with channels, direct messages, threads and reactions in real time, including Google and guest login.",
       "third": "Planned as a team project, but with too few participants I built it on my own in Angular with signals and Firebase. I learned to secure data with Firestore rules (deny by default, members only) and to keep many real-time listeners clean and fast."
-    }
+    },
+    "coderr": {
+      "about": "Freelancer platform: businesses offer services in three packages, customers order and review them. The API runs in Docker on my own server.",
+      "third": "My first own deployment: I set up a Linux server, secured it with SSH keys, a firewall and HTTPS, and run the API in Docker. GitHub Actions runs the tests and security checks on every push."
+    },
+    "videoflix": {
+      "about": "Video streaming platform. Uploaded videos are converted in the background into HLS streams in 480p, 720p and 1080p and played in the browser.",
+      "third": "Background jobs with Redis and RQ, FFmpeg and Docker. A code review found two security gaps my tests had missed. Since then I also look at my APIs from an attacker's point of view."
+    },
+    "quizly": {
+      "about": "Turns a YouTube video into a quiz: the audio is downloaded, transcribed with Whisper and turned into ten questions by Gemini.",
+      "third": "Connecting several external tools in one request: yt-dlp, a local AI model and an AI API. I learned to keep API keys out of the code and to handle errors of external services cleanly."
+    },
+    "kanmind": {
+      "about": "REST API for a Kanban board: boards with members, tasks with status, priority and reviewer, and comments.",
+      "third": "My first Django REST API. I learned how permissions decide who may read or change what, for example that only members see a board and only its owner may delete it."
+    },
+    "group_backend": "Backend projects",
+    "group_frontend": "Frontend projects"
   },
   "contact": {
     "title": "Contact me",

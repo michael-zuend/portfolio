@@ -39,9 +39,11 @@
       <a class="btn btn--outline" [href]="project().github" target="_blank" rel="noopener noreferrer">
         {{ 'work.github' | translate }}
       </a>
-      <a class="btn btn--filled" [href]="project().live" target="_blank" rel="noopener noreferrer">
-        {{ 'work.live' | translate }}
-      </a>
+      @if (project().live; as live) {
+        <a class="btn btn--filled" [href]="live" target="_blank" rel="noopener noreferrer">
+          {{ 'work.live' | translate }}
+        </a>
+      }
     </div>
   </div>
 </article>

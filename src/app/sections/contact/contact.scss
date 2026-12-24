@@ -5,8 +5,11 @@
   display: block;
   background: $bg;
 
+  // At least as wide as the visible area next to the sidebar, so at the
+  // end of the page only the contact section is visible and nothing of
+  // the projects section shows on the left.
   @include desktop {
-    flex: 0 0 u(1220);
+    flex: 0 0 max(#{u(1220)}, calc(100vw - #{u($sidebar-w)}));
     height: 100dvh;
   }
 

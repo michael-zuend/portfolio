@@ -81,6 +81,10 @@ npm run build    # output in dist/portfolio/browser
 
 | Project | Stack | Live |
 |---|---|---|
+| Coderr | Django REST Framework, PostgreSQL, Docker | [coderr.michaelzuend.ch](https://coderr.michaelzuend.ch) |
+| Videoflix | Django REST Framework, PostgreSQL, Redis, FFmpeg | [GitHub](https://github.com/michael-zuend/videoflix-Backand) |
+| Quizly | Django REST Framework, Whisper, Gemini API | [GitHub](https://github.com/michael-zuend/quizly-backend) |
+| KanMind | Django REST Framework | [GitHub](https://github.com/michael-zuend/KanMind-backend) |
 | DA Bubble | Angular, TypeScript, Firebase | [dabubble.michaelzuend.ch](https://dabubble.michaelzuend.ch) |
 | Join | JavaScript, Firebase, n8n, Gemini API | [join.michaelzuend.ch](https://join.michaelzuend.ch) |
 | El Pollo Loco | JavaScript (OOP), HTML, CSS | [pollo-loco.michaelzuend.ch](https://pollo-loco.michaelzuend.ch) |
@@ -88,7 +92,7 @@ npm run build    # output in dist/portfolio/browser
 ## Next Steps
 
 - Replace the PHP mailer with my own backend
-- Containerize with Docker and deploy through a CI/CD pipeline with automated tests and dependency checks
+- Deploy automatically through a CI/CD pipeline with automated tests and dependency checks
 
 ## Author
 
